@@ -3,7 +3,7 @@
 
 package:
   name: r-metrica
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8b451964a8729d407deb9922e09bdce1d9a24ca67f71605828dc25a2cea5b5e6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
